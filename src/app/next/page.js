@@ -16,7 +16,7 @@ const page = () => {
 
                 <div className="content">
                     <h1>Welcome</h1>
-                    <p>Your text goes here</p>
+                    <p>Hmaari Shaadi m Zaroor Aana...</p>
                 </div>
             </div>
         </>
